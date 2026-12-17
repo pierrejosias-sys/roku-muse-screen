@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+  <interface><field id="streamUrlOverride" type="string" value="" /></interface>
+  <script type="text/brightscript" uri="pkg:/components/Config.brs" />
+  <script type="text/brightscript" uri="pkg:/components/VersionHistory.brs" />
+  <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+  <children>
+    <Rectangle width="1920" height="1080" color="0x0B0B0FFF" />
+    <Video id="player" width="1920" height="1080" visible="false" />
+    <Group id="board" visible="false" />
+    <Poster id="poster" translation="[460,90]" width="1000" height="760" loadDisplayMode="scaleToFit" visible="false" />
+    <Label id="title" translation="[90,60]" width="1740" height="90" font="font:LargeBoldSystemFont" color="0xFFD166FF" text="MUSE" />
+    <Label id="menu" translation="[140,200]" width="1640" height="780" font="font:LargeSystemFont" color="0xFFFFFFFF" wrap="true" />
+    <Label id="body" translation="[90,180]" width="1740" height="760" font="font:MediumSystemFont" color="0xFFFFFFFF" wrap="true" visible="false" />
+    <Label id="caption" translation="[90,880]" width="1740" height="110" font="font:MediumBoldSystemFont" color="0xFFFFFFFF" wrap="true" visible="false" />
+    <Group id="cursor" visible="false">
+      <Rectangle id="ripple" translation="[-14,-14]" width="92" height="92" color="0xFF6B5B55" visible="false" />
+      <Poster width="64" height="96" uri="pkg:/images/cursor.png" />
+    </Group>
+    <Label id="hint" translation="[90,1000]" width="1740" height="50" font="font:SmallSystemFont" color="0xB8B8C8FF" text="Up/Down + OK = open    Back = menu / exit" />
+    <Timer id="tick" duration="0.016" repeat="true" />
+  </children>
+</component>

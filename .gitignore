@@ -1,0 +1,14 @@
+.token
+mac/.token
+*.zip
+versions/
+test/
+__pycache__/
+*.pyc
+*.log
+board-data.json
+panels.json
+votes.json
+gallery.json
+gallery-img/
+.env
